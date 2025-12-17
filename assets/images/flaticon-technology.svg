@@ -1,0 +1,44 @@
+<!-- flaticon-technology SVG (microchip / tech icon) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+     fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+     aria-hidden="true" role="img">
+  <title>Technology / Microchip</title>
+
+  <!-- outer chip body -->
+  <rect x="4.2" y="4.2" width="15.6" height="15.6" rx="2.2" ry="2.2"/>
+
+  <!-- inner square (die) -->
+  <rect x="8.2" y="8.2" width="7.6" height="7.6" rx="1" ry="1"/>
+
+  <!-- pins top -->
+  <line x1="9.5" y1="2.6" x2="9.5" y2="4.2"/>
+  <line x1="12"   y1="2.6" x2="12"   y2="4.2"/>
+  <line x1="14.5" y1="2.6" x2="14.5" y2="4.2"/>
+
+  <!-- pins right -->
+  <line x1="19.4" y1="9.5" x2="21"   y2="9.5"/>
+  <line x1="19.4" y1="12"   x2="21"   y2="12"/>
+  <line x1="19.4" y1="14.5" x2="21"   y2="14.5"/>
+
+  <!-- pins bottom -->
+  <line x1="14.5" y1="21.4" x2="14.5" y2="19.8"/>
+  <line x1="12"   y1="21.4" x2="12"   y2="19.8"/>
+  <line x1="9.5"  y1="21.4" x2="9.5"  y2="19.8"/>
+
+  <!-- pins left -->
+  <line x1="2.6" y1="14.5" x2="4.2" y2="14.5"/>
+  <line x1="2.6" y1="12"   x2="4.2" y2="12"/>
+  <line x1="2.6" y1="9.5"  x2="4.2" y2="9.5"/>
+
+  <!-- small circuit traces -->
+  <path d="M8.2 12h-2.2" />
+  <path d="M18 12h2.2" />
+  <path d="M12 8.2v-2.2" />
+  <path d="M12 18v2.2" />
+
+  <!-- decorative node circles -->
+  <circle cx="6.6" cy="12" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="17.4" cy="12" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="6.6" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="12" cy="17.4" r="0.9" fill="currentColor" stroke="none"/>
+</svg>

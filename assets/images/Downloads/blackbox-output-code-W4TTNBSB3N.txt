@@ -1,0 +1,9 @@
+
+4. For boat details:
+```html
+```diff
+<<<<<<< SEARCH
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/c9a140ef-603d-4718-b781-8cc714378502.png" alt="Main view of Bavaria Cruiser 46 sailing yacht with sails up in Mediterranean waters" class="w-full h-full object-cover">
+=======
+                            <img src="https://placehold.co/1200x800?text=Boat+Exterior" alt="Yacht exterior view" class="w-full h-full object-cover">
+>>>>>>> REPLACE
